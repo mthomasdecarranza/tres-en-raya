@@ -36,3 +36,11 @@
     transform: rotate(360deg);
   }
 }
+
+.clicable {
+  cursor: pointer;
+}
+
+.noClicable {
+  cursor: not-allowed;
+}
